@@ -3,6 +3,16 @@ layout: page
 title: Timeline
 ---
 
+### 2026
+
+**February 2026:** Started as a Senior Research Associate in the School of Geographical Sciences, University of Bristol
+
+### 2025
+
+**August 2025:** Completed my PhD at the University of Leeds: *Extreme rainfall and temporal loading: Towards more effective design storms*
+
+**July 2025:** Paper on the sensitivity of urban pluvial flooding to the temporal distribution of rainfall in design storms published in the Journal of Flood Risk Management
+
 ### 2024
 
 **March 2024:** Paper rejected by Computers, Environment and Urban Systems after review ["Understanding Pedestrian Dynamics using Machine Learning with Real-Time Urban Sensors"]
