@@ -51,4 +51,4 @@ Asher, M., Leston-Bandeira, C. and Spaiser, V. (2017). Assessing the effectivene
 
 ## Thesis
 
-Asher, M. (2025). *Extreme rainfall and temporal loading: Towards more effective design storms.* PhD thesis, University of Leeds.
+Asher, M. (2025). *Extreme rainfall and temporal loading: Towards more effective design storms.* PhD thesis, University of Leeds. [White Rose eTheses Online](https://etheses.whiterose.ac.uk/view/creators/Asher=3AMolly=3A=3A.html)
